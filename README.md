@@ -9,10 +9,10 @@ This repository will contain three assignments created using p5.js.
 ## Assignments
 
 ### Assignment 1
-Halloween Ghost Array
+Postal Stamp
 
 ### Assignment 2
-Retro Arcade Machine
+Fairy Tail Image Project
 
 ### Assignment 3
-Fairy Tail Image Project
+Retro Arcade Machine
